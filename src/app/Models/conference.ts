@@ -1,5 +1,5 @@
 export class Conference {
-
+    
  id!: number;
  titre!: string;
  description!: string;
